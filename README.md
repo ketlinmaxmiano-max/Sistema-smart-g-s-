@@ -1,0 +1,1 @@
+O Smart Gas é uma solução baseada em IoT e Inteligência Artificial projetada para monitorar, controlar e prever o consumo de gás residencial em tempo real. Este projeto de Engenharia de Software integra sensores inteligentes com uma aplicação móvel focada em segurança (detecção de vazamentos), economia (previsão de término via IA) e experiência do usuário (UX)
